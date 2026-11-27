@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Broken link detector
 // @namespace    https://docs.scriptcat.org/
-// @version      1.1.2
+// @version      1.1.3
 // @description  Detect broken/live link on the web
 // @author       CodeIter
 // @match        *://*/*
@@ -21,7 +21,7 @@
         // Visual Styling Config
         EMOJI_SIZE: '18px',               // Configurable font size for the emoji indicators
         LIVE_EMOJI: '🔗',                 // Emoji displayed when a link is live
-        BROKEN_EMOJI: '⛓️‍💥❌',             // Emoji displayed when a link is broken
+        BROKEN_EMOJI: '⛓️‍💥',             // Emoji displayed when a link is broken
         LIVE_TITLE: 'Live link',           // Tooltip title for live links
         BROKEN_TITLE: 'Broken link',       // Tooltip title for broken links
         
